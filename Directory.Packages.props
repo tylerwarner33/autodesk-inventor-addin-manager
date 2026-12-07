@@ -17,6 +17,6 @@
 
 	<!-- Tests only. -->
 	<ItemGroup>
-		<PackageVersion Include="xunit.v3" Version="4.0.3" />
+		<PackageVersion Include="xunit.v3" Version="4.0.4" />
 	</ItemGroup>
 </Project>
